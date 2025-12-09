@@ -1,5 +1,6 @@
-# 📚 Advance SQL Project  
-## Data Warehousing + EDA + Advanced Data Analytics
+# 🚀 Advance SQL Project : Data Warehousing + EDA + Advanced Data Analytics
+
+![Project Banner](banner.png)
 
 A complete, end-to-end **SQL-driven Data Warehouse & Analytics Project**, covering:
 
